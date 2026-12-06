@@ -3,8 +3,8 @@
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/ivesmw)
 [![Gmail](https://img.shields.io/badge/-Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:wtnbives@gmail.com)
 
-I'm a backend-leaning fullstack dev that just moved to Japan.
-Most experienced in TypeScript, but practicing more Go every day.
+I'm a backend-leaning fullstack dev based in Tokyo.
+Most experienced in TypeScript, but trying to get better in Go as well.
 
 - 🤘 Metalhead and guitar player
 - 🎬 Bit of a film nerd
@@ -13,7 +13,11 @@ Most experienced in TypeScript, but practicing more Go every day.
 ### What I'm working on
 
 **HUBI** — a competitive Valorant platform for a female gaming community.  
-*NestJS · Go · Riot API · Microservices*
+<!-- *NestJS · Go · Riot Games API · Microservices* -->
+
+**Tide** - bullet journal inspired task/habits manager app.
+
+**Block Bomba** - you're not ready for it yet 🤫.
 
 ---
 
