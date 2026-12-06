@@ -16,9 +16,9 @@ Most experienced in TypeScript, but trying to get better in Go as well.
 **HUBI** — a competitive Valorant platform for a female gaming community.  
 <!-- *NestJS · Go · Riot Games API · Microservices* -->
 
-**Tide** - bullet journal inspired task/habits manager app.
+**Tide** — bullet journal inspired task/habits manager app.
 
-**Block Bomba** - you're not ready for it yet 🤫.
+**Block Bomba** — you're not ready for it yet 🤫.
 
 ---
 
