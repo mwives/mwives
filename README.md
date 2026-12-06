@@ -18,7 +18,7 @@ Most experienced in TypeScript, but trying to get better in Go as well.
 
 **Tide** — bullet journal inspired task/habits manager app.
 
-**Block Bomba** — you're not ready for it yet 🤫.
+**Block Bomba** — you're not ready for it yet 🤫
 
 ---
 
