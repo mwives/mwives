@@ -4,6 +4,7 @@
 [![Gmail](https://img.shields.io/badge/-Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:wtnbives@gmail.com)
 
 I'm a backend-leaning fullstack dev based in Tokyo.
+
 Most experienced in TypeScript, but trying to get better in Go as well.
 
 - 🤘 Metalhead and guitar player
